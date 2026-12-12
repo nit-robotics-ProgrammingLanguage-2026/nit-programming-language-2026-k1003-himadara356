@@ -41,7 +41,7 @@ Student data[18] = {
     }
     else if (a==0)
     {
-         for (int i = 1 ; i <= b+2; i++)
+         for (int i = 1 ; i <= b+1; i++)
     {
         if (data[i-1].e > max)
         {
@@ -50,10 +50,7 @@ Student data[18] = {
         }
     }
     }
-    else if (a==0&&b==1)
-    {
-         maxno = 0;
-    }
+    
     else{
     for (int i = a; i < b; i++)
     {
