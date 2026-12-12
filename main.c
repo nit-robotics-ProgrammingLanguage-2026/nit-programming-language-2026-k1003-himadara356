@@ -35,14 +35,31 @@ Student data[18] = {
 
     int max = -1;
     int maxno = 0;
-    for (int i = a; i < b; i++)
+    if (a==b)
     {
-        if (data[i].e >= max)
+        maxno = a;
+    }
+    else if (a==0)
+    {
+         for (int i = 1 ; i < b; i++)
+    {
+        if (data[i].e > max)
         {
             max = data[i].e;
             maxno = i;
         }
     }
+    }
+    else{
+    for (int i = a; i < b; i++)
+    {
+        if (data[i].e > max)
+        {
+            max = data[i].e;
+            maxno = i;
+        }
+    }
+}
     printf("%d", data[maxno].id);
     return 0;
 }
