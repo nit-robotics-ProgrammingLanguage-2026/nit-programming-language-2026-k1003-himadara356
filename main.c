@@ -41,12 +41,12 @@ Student data[18] = {
     }
     else if (a==0)
     {
-         for (int i = 1 ; i <= b+1; i++)
+         for (int i = a ; i <= b; i++)
     {
-        if (data[i-1].e > max)
+        if (data[i].e > max)
         {
-            max = data[i-1].e;
-            maxno = i-1;
+            max = data[i].e;
+            maxno = i;
         }
     }
     }
