@@ -50,6 +50,10 @@ Student data[18] = {
         }
     }
     }
+    else if (a==0&&b==1)
+    {
+         maxno = 0;
+    }
     else{
     for (int i = a; i < b; i++)
     {
